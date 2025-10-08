@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My World</title>
+    <script>
+        function validetfrom() {
+            var x = document.forms["myform"]["fname"].value;
+            if (x == "") {
+                alert("Your name should not be emty");
+                return false;
+            }
+            else document.write("Login Successfully");
+            var y = document.forms["myform2"]["fage"].value;
+            if (y == "") {
+                alert("You should not be less then 18");
+                return false;
+            }
+            else document.write("Login Successfully");
+            var z = document.forms["myform2"]["femail"].value;
+            if (z == "") {
+                alert("Your email should be valid");
+                return false;
+            }
+            else document.write("Login Successfully");
+            var a = document.forms["myform2"]["fpword"].value;
+            if (a == "") {
+                alert("Your password should not be less then 8 character ");
+                return false;
+            }
+            else document.write("Login Successfully");
+            var b = document.forms["myform2"]["faddress"].value;
+            if (b == "") {
+                alert("Your address should be valid");
+                return false;
+            }
+            else document.write("Login Successfully");
+            var c = document.forms["myform2"]["fg&a"].value;
+            if (c == "") {
+                alert("You should choose Gender & Favourite Anime");
+                return false;
+            }
+            else document.write("Login Successfully");
+        }
+    </script>
+    <style>
+        .form {
+            text-align: center;
+            text-shadow: 2px 2px 3px;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form">
+        <h1>Login</h1>
+    </div>
+    <form name="myform2" onsubmit="validetfrom()">
+        First Name<br><input type="text" name="fname"><br><br>
+        Last Name<br> <input type="text" name="fname"><br><br>
+    </form>
+    <form name="myform" onsubmit="validetfrom()">
+        Age<br> <input type="number" name="fage"><br><br>
+        Email<br> <input type="text" name="femail"><br><br>
+        <label>Password (This will be hidden)</label><br>
+            <input type="password" id="password" name="fpword"><br><br>
+        <label>Date of Birth</label><br>
+            <input type="text" id="birthday"><br><br>
+        Address<br> <input type="text" name="faddress"><br><br>
+        Contect<br> <input type="number" name=""><br><br>
+        <label>Gender</label><br>
+            <input type="radio" id="female" name="gender" value="Female">Female<br><br>
+            <input type="radio" id="male" name="gender" value="Male">Male<br><br>
+            <label>Favourite Anime</label><br>
+            <input type="radio" id="country" value="Japanese"  name="fg&a">Japanese<br><br>
+            <input type="radio" id="country" value="Chinese" name="fg&a">Chinese<br><br>
+        <input type="submit" value="submit">
+    </form>
+</body>
+
+</html>
